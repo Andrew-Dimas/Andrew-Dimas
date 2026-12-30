@@ -4,7 +4,7 @@
 Focusing on **Embedded Systems · Power Electronics · IoT · Applied AI/Computer Vision**
 
 [![Email](https://img.shields.io/badge/Email-UGM_Student-blue?logo=gmail&logoColor=white)](mailto:andrewavellinodimasrisnawan@mail.ugm.ac.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrew_Dimas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrew-avellino-dimas-risnawan/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrew_Dimas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrewavellinodimasrisnawan/)
 [![GitHub](https://img.shields.io/badge/GitHub-Andrew--Dimas-181717?logo=github&logoColor=white)](https://github.com/Andrew-Dimas)
 
 ---
